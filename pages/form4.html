@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Login and Feedback Form</title>
+</head>
+<a href="../index.html">HOME</a>
+<body>
+     (Login Details and Feedback) -->
+    <h1>User Login and Feedback</h1>
+    <form action="#" method="POST">
+
+        
+        <fieldset>
+            <legend>Login Details</legend>
+            
+            
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="user_name" required><br><br>
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="user_email" required><br><br>
+            
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="user_password" required><br><br>
+            
+        </fieldset>
+
+        
+        <fieldset>
+            <legend>Your Feedback</legend>
+            
+            <p>Please check all the emotions that apply to you:</p>
+            
+            <input type="radio" id="angry" name="emotion" value="Angry">
+            <label for="angry">Angry</label><br>
+
+            <input type="radio" id="sad" name="emotion" value="Sad">
+            <label for="sad">Sad</label><br>
+
+            <input type="radio" id="happy" name="emotion" value="Happy">
+            <label for="happy">Happy</label><br>
+
+            <input type="radio" id="amazed" name="emotion" value="Amazed">
+            <label for="amazed">Amazed</label><br>
+
+            <br>
+            <p>How satisfied were you with the service?</p>
+            
+            <input type="radio" id="v_satisfied" name="satisfaction" value="Very Satisfied">
+            <label for="v_satisfied">Very Satisfied</label><br>
+
+            <input type="radio" id="satisfied" name="satisfaction" value="Satisfied">
+            <label for="satisfied">Satisfied</label><br>
+            
+            
+            <input type="radio" id="not_satisfied" name="satisfaction" value="Not Satisfied">
+            <label for="not_satisfied">Not Satisfied</label><br>
+            
+        </fieldset>
+        
+        <br>
+        <button type="submit">Submit Feedback</button>
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Profile and Skills Form</title>
+</head>
+<a href="../index.html">HOME</a>
+<body>
+     
+    <h1>User Registration</h1>
+    <form action="#" method="POST">
+        
+        
+        <label for="password">Password*</label>
+        <input type="password" id="password" name="user_password" required><br>
+
+    
+        <fieldset>
+            <legend>Gender*</legend>
+            <input type="radio" id="male" name="gender" value="male" required>
+            <label for="male">Male</label>
+            
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+        </fieldset>
+        
+        <br>
+        
+        
+        <fieldset>
+            <legend>Programming Skill</legend>
+            <input type="checkbox" id="java" name="skill_java" value="Java">
+            <label for="java">Java</label>
+            
+            <input type="checkbox" id="cpp" name="skill_cpp" value="C++" checked>
+            <label for="cpp">C++</label>
+            
+            <input type="checkbox" id="csharp" name="skill_csharp" value="C#">
+            <label for="csharp">C#</label>
+        </fieldset>
+
+        <br>
+
+        
+        <fieldset>
+            <legend>Fruit</legend>
+            <label for="fruit_select">Choose a fruit</label>
+            <select id="fruit_select" name="favorite_fruit">
+                <option value="banana">Banana</option>
+                <option value="apple">Apple</option>
+                <option value="orange">Orange</option>
+                <option value="grape">Grape</option>
+            </select>
+        </fieldset>
+
+        <br>
+        <button type="submit">Register</button>
+
+    </form>
+</body>
+</html>
